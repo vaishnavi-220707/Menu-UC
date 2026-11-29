@@ -8,3 +8,8 @@ Thumbs.db
 
 # Local
 *.local
+
+# Vercel build output
+.vercel/
+
+.vercel
